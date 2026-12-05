@@ -32,7 +32,7 @@ discordDelivery:
       channelId: "540333462301835264"
       guildId: "255675758381498369"
     -
-      state: "ready"
+      state: "sending"
   lease:
     id: "902323b0-72b0-48d6-b1bf-4864a64ebc08"
     expiresAt: "2026-12-05T04:27:40.249Z"
