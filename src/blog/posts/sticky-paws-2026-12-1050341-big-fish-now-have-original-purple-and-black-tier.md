@@ -14,10 +14,25 @@ syndication:
   {}
 syndicationStatus:
   bluesky: "requested"
+  discord: "requested"
 syndicationRequestedAt:
   bluesky: "2026-12-05T04:12:40.249Z"
+  discord: "2026-12-05T04:12:40.249Z"
 syndicationCheckedAt:
   bluesky: "2026-12-05T04:12:40.249Z"
+  discord: "2026-12-05T04:12:40.249Z"
+discordDelivery:
+  schema: 1
+  payloadDigest: "f7a492470318c569ed5f0a842cecf0ee0c0f4fb71384ee4fcc5bbdd767ba08ab"
+  webhookId: "1477849784357486612"
+  chunks:
+    -
+      state: "ready"
+    -
+      state: "ready"
+  lease:
+    id: "902323b0-72b0-48d6-b1bf-4864a64ebc08"
+    expiresAt: "2026-12-05T04:27:40.249Z"
 ---
 
 ## Added
