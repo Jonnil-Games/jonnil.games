@@ -14,10 +14,23 @@ syndication:
   {}
 syndicationStatus:
   bluesky: "requested"
+  discord: "requested"
 syndicationRequestedAt:
   bluesky: "2026-12-23T17:23:05.801Z"
+  discord: "2026-12-23T17:23:05.801Z"
 syndicationCheckedAt:
   bluesky: "2026-12-23T17:23:05.801Z"
+  discord: "2026-12-23T17:23:05.801Z"
+discordDelivery:
+  schema: 1
+  payloadDigest: "0ce9ecb487706fda31b09e7f47216a7938c82c40492e8050e7403a74d0aa5e58"
+  webhookId: "1477849784357486612"
+  chunks:
+    -
+      state: "ready"
+  lease:
+    id: "b862e61c-ac32-41e5-af2b-905050fd080d"
+    expiresAt: "2026-12-23T17:38:05.801Z"
 ---
 
 # Sticky Paws 2026.12.1231735 - Double Jump upgrades
