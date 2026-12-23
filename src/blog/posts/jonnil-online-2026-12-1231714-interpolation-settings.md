@@ -27,10 +27,12 @@ discordDelivery:
   webhookId: "1477849784357486612"
   chunks:
     -
-      state: "ready"
+      state: "sending"
   lease:
     id: "9ad6e347-2de5-4a16-b0f8-d191aa0bd643"
     expiresAt: "2026-12-23T16:49:24.396Z"
+  guildId: "255675758381498369"
+  channelId: "540333462301835264"
 ---
 
 # JonnilOnline 2026.12.1231714 - Interpolation settings
