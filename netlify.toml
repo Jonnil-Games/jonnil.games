@@ -92,6 +92,16 @@ status = 301
 
 # Legal page aliases
 [[redirects]]
+from = "/sticky-paws/privacy-policy"
+to = "/privacy-policy#sticky-paws"
+status = 301
+
+[[redirects]]
+from = "/sticky-paws/privacy-policy/"
+to = "/privacy-policy#sticky-paws"
+status = 301
+
+[[redirects]]
 from = "/privacy-policy"
 to = "/privacy-policy.html"
 status = 301

@@ -635,6 +635,11 @@ main.legal-page {
   padding: var(--spacing-2xl) var(--spacing-xl);
 }
 
+/* Keep legal section links below the fixed navigation bar. */
+main.legal-page [id] {
+  scroll-margin-top: 6rem;
+}
+
 /* Hero Section */
 .hero {
   text-align: center;

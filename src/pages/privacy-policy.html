@@ -69,11 +69,18 @@
         <h1 data-i18n="privacy.title">Privacy Policy</h1>
         <p>
             <span data-i18n="privacy.updatedLabel">Last updated:</span>
-            <span data-date="2026-01-24" class="js-local-date">January 24, 2026</span>
+            <span data-date="2026-12-15" class="js-local-date">December 15, 2026</span>
         </p>
 
+        <nav aria-label="Privacy policy sections">
+            <ul>
+                <li><a href="#website">Website</a></li>
+                <li><a href="#sticky-paws">Sticky Paws</a></li>
+            </ul>
+        </nav>
+
         <section style="margin-bottom: 2rem;">
-            <h2 data-i18n="privacy.section1.title">1. Introduction</h2>
+            <h2 id="website" tabindex="-1" data-i18n="privacy.section1.title">1. Introduction</h2>
             <p data-i18n="privacy.section1.body">
                 Welcome to Jonnil Games. We respect your privacy and are committed to protecting your personal data.
                 This privacy policy will inform you as to how we look after your personal data when you visit our
@@ -110,6 +117,32 @@
                 </span>
                 <a href="mailto:contact@jonnil.games">contact@jonnil.games</a>.
             </p>
+        </section>
+        <section lang="en" aria-labelledby="sticky-paws" style="margin-bottom: 2rem;">
+            <h2 id="sticky-paws" tabindex="-1">Sticky Paws</h2>
+            <p>This information describes the current development version of Sticky Paws.
+                Released builds may differ. You can also read the policy bundled with your game offline.</p>
+            <p>Policy text updated: <time datetime="2026-11-16">November 16, 2026</time>.
+                Available in English.</p>
+            <h3>Your choices</h3>
+            <p>You can play and read this information offline without an account or telemetry permission. Options &gt; Telemetry Data explains fields and effective saved choices. Automatic diagnostic recording and sending start Off. Choosing optional details does not start capture. Each optional field has its own choice. Selecting one field does not select another. No gameplay/editor usage analytics is part of this diagnostic implementation.</p>
+            <h3>Diagnostic reports</h3>
+            <p>Automatic sending is a separate choice. Reports go to Jonnil Studio&#x27;s diagnostic receiver and private Google Cloud Storage. The game confirms a report only after the server verifies storage. A local record or completed network operation alone is not proof of storage. Other local files are not attached to reports.</p>
+            <p>If you deliberately enable local crash recording, the minimized record uses a schema, crash kind, random per-report ID, authored build label, Windows platform, notice version and safe error code. There is no permanent player, device, client or session identifier. Included Data explains optional fields. Unavailable or declined values stay absent. Automatic records exclude OS, creator and device names, platform IDs, local/project paths, secrets, custom content, arbitrary exception text and unrestricted global/INI dumps. Optional code frames contain only mapped authored resources/events and valid lines. Allowed selected information can still describe an error and coarse context. We do not promise that every diagnostic value is anonymous or non-personal.</p>
+            <h3>Local crash details</h3>
+            <p>The crash screen shows the original cause and code location. You can choose to copy the full details, including the stack trace. Local runtime output also includes them. These may contain paths or private values and are not added to diagnostic reports automatically. Review them before sharing. The game does not write a separate raw crash dump. Runtime or platform logging can keep output under its own settings.</p>
+            <h3>Manual review and export</h3>
+            <p>You may review a copy of a saved crash report before sharing it. You cannot create a report by choosing an error code or typing a crash summary. Optional data can be removed. The review copy stays in memory and is discarded on Back, close or restart. Approval expires after 30 minutes or earlier on relevant changes. It never enables future automatic collection.</p>
+            <p>Export reviewed copy saves an independent local copy and sends nothing. Sharing it later follows the chosen recipient&#x27;s rules and visibility. Public bug attachments may be visible to others. Exported/synced copies are outside managed cleanup. A new manual report gets a fresh ID and could duplicate an earlier submission whose receipt was uncertain.</p>
+            <h3>Local storage and deletion</h3>
+            <p>Optional local originals: at most 14 days, 20 records and 5 MiB total. Automatic pending reports: at most 7 days, 10 entries and 640 KiB total. Local status/receipts: at most 30 days, 50 entries and 64 KiB total. Cleanup runs on startup/active cleanup while the game runs, not while closed. Failed cleanup is shown honestly. Viewing/restart never renews original age. View My Data works offline. Off stops new automatic records, sampling, enrollment, uploads and retries. Existing files remain until expiry/deletion.</p>
+            <p>Discard pending and Delete local records have different scopes. Other local debug/crash files remain separate, may include information excluded from these reports, and are never automatically attached. Their deliberate review/export/deletion controls explain what is affected.</p>
+            <p>Local deletion does not remove server/hosting copies. Dispatched bytes may have arrived after timeout/cancellation. A verified remote removal process is not available through this implementation. New remote reports use storage configured to delete them after 30 days. Deletion runs asynchronously and can happen later. Retries do not renew the original storage time. Soft delete and object versioning are disabled for this report storage. Access and retention for historical reports are unverified. Hosting and request logs are separate.</p>
+            <h3>Online creations and platforms</h3>
+            <p>Deliberate online sharing/download features process uploaded levels, characters, creator attribution and metadata for that feature. Shared content may be available to other players. Creator name credits your uploads. it is separate from diagnostics. Avoid personal/private information in shared content. These features use server requests, authentication and request/security metadata independently of diagnostic JSON. Servers can process source IP and request time. The local diagnostic viewer does not contain every server, hosting or platform log.</p>
+            <p>Steam, Nintendo and the operating system process information separately under their own policies. Off does not disable platform reporting or online actions you request. Steam: https://store.steampowered.com/privacy_agreement/ Nintendo: https://www.nintendo.com/privacy-policy/</p>
+            <h3>Contact and the website copy</h3>
+            <p>For privacy questions, contact contact@jonnil.games. Avoid attaching unrestricted logs or sensitive content to public requests. Reading this local copy does not contact that address or open a browser. Read on website is a separate deliberate action. the web copy can change independently. A web update never silently expands a saved diagnostic choice or the scope described here.</p>
         </section>
     </main>
 
