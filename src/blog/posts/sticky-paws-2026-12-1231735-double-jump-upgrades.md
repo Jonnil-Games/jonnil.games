@@ -27,7 +27,10 @@ discordDelivery:
   webhookId: "1477849784357486612"
   chunks:
     -
-      state: "sending"
+      state: "confirmed"
+      messageId: "1585347068669599848"
+      channelId: "540333462301835264"
+      guildId: "255675758381498369"
   lease:
     id: "b862e61c-ac32-41e5-af2b-905050fd080d"
     expiresAt: "2026-12-23T17:38:05.801Z"
