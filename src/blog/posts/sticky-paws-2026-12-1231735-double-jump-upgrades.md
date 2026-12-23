@@ -27,10 +27,12 @@ discordDelivery:
   webhookId: "1477849784357486612"
   chunks:
     -
-      state: "ready"
+      state: "sending"
   lease:
     id: "b862e61c-ac32-41e5-af2b-905050fd080d"
     expiresAt: "2026-12-23T17:38:05.801Z"
+  guildId: "255675758381498369"
+  channelId: "540333462301835264"
 ---
 
 # Sticky Paws 2026.12.1231735 - Double Jump upgrades
