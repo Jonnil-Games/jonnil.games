@@ -14,10 +14,23 @@ syndication:
   {}
 syndicationStatus:
   bluesky: "requested"
+  discord: "requested"
 syndicationRequestedAt:
   bluesky: "2026-12-23T16:34:24.396Z"
+  discord: "2026-12-23T16:34:24.396Z"
 syndicationCheckedAt:
   bluesky: "2026-12-23T16:34:24.396Z"
+  discord: "2026-12-23T16:34:24.396Z"
+discordDelivery:
+  schema: 1
+  payloadDigest: "58abd6093e789f131e57c41e79ac134c46e79c74319b1f8bc1f6f3b62be1bebe"
+  webhookId: "1477849784357486612"
+  chunks:
+    -
+      state: "ready"
+  lease:
+    id: "9ad6e347-2de5-4a16-b0f8-d191aa0bd643"
+    expiresAt: "2026-12-23T16:49:24.396Z"
 ---
 
 # JonnilOnline 2026.12.1231714 - Interpolation settings
