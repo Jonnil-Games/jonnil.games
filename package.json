@@ -20,7 +20,7 @@
     "node": ">=24"
   },
   "devDependencies": {
-    "eslint": "^8.57.1",
+    "eslint": "^10.16.0",
     "prettier": "^3.8.1",
     "serve": "14.2.6",
     "@playwright/test": "^1.60.0"
